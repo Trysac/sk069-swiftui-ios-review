@@ -4,20 +4,23 @@ Review SwiftUI and iOS Swift code for state handling, Swift 6 concurrency and vi
 
 Zero dependencies. Swift 5.9 or newer, Foundation only.
 
-## Build and run
+## Install
 
+    git clone <this repository> swiftui-review
+    cd swiftui-review
     swift build -c release
-    .build/release/swiftui-review check path/to/Sources --format md
 
-Shell scanner (no compile step):
-
-    sh skill/swiftui-ios-review/scripts/scan.sh path/to/Sources
+The binary is `.build/release/swiftui-review`. The shell scanner needs no install.
 
 ## Usage
 
     swiftui-review check <path> [--format json|md] [--min-severity info|warning|error]
     swiftui-review --version
     swiftui-review --help
+
+Shell scanner (no compile step):
+
+    sh skill/swiftui-ios-review/scripts/scan.sh path/to/Sources
 
 ## Exit codes
 
@@ -27,7 +30,7 @@ Shell scanner (no compile step):
 
 ## Checks
 
-    scripts/check.sh
+    sh scripts/check.sh
 
 Runs the shell scanner on fixtures and the Swift build and tests when a Swift toolchain is available. CI runs the Swift checks on macOS.
 
